@@ -1,0 +1,86 @@
+===============================================
+APUNTES DEL PROYECTO - GAMESTORE
+===============================================
+
+FECHA DE INICIO: 15 de Abril de 2026
+
+===============================================
+ESTRUCTURA DEL PROYECTO
+===============================================
+
+📁 GameStore/
+  ├── index.html (Página principal)
+  ├── styles.css (Estilos CSS)
+  ├── apuntes.txt (Este archivo)
+  └── README.md (Información del proyecto)
+
+===============================================
+CARACTERÍSTICAS IMPLEMENTADAS
+===============================================
+
+✅ Página de inicio con hero section
+✅ Catálogo de videojuegos para:
+   - PlayStation 3
+   - PlayStation 4
+   - PlayStation 5
+   - Xbox Series X/S
+
+✅ Diseño responsivo
+✅ Navegación intuitiva
+✅ Estilos CSS3 con gradientes y efectos hover
+
+===============================================
+TECNOLOGÍAS UTILIZADAS
+===============================================
+
+- HTML5: Estructura semántica
+- CSS3: Estilos, Grid, Flexbox, gradientes
+- Git: Control de versiones
+
+===============================================
+PRÓXIMOS PASOS / MEJORAS FUTURAS
+===============================================
+
+[ ] Crear página de detalles del producto
+[ ] Implementar sistema de carrito persistente (localStorage)
+[ ] Conectar a una base de datos
+[ ] Crear página de administración
+[ ] Añadir sistema de login/registro
+[ ] Implementar métodos de pago
+[ ] Añadir búsqueda de productos
+[ ] Mejorar SEO
+[ ] Crear sistema de reseñas
+
+===============================================
+NOTAS DE DESARROLLO
+===============================================
+
+- Los precios son ejemplos, ajustar según necesario
+- Las imágenes usan placeholder.com, reemplazar con imágenes reales
+- Proyecto simple: Solo HTML5 y CSS3
+- Página estática sin interactividad JavaScript
+
+===============================================
+COMANDOS GIT ÚTILES
+===============================================
+
+git status          -> Ver cambios
+git add .          -> Agregar todos los cambios
+git commit -m "mensaje"  -> Hacer commit
+git push            -> Enviar a GitHub
+git log             -> Ver historial de commits
+git pull            -> Descargar cambios de GitHub
+
+===============================================
+NAVEGACIÓN EN LA PÁGINA
+===============================================
+
+- Inicio: Sección hero con call-to-action
+- Productos: Catálogo con filtrado
+- Contacto: Formulario de contacto
+
+===============================================
+FECHA ÚLTIMA ACTUALIZACIÓN
+===============================================
+
+15/04/2026 - Creación inicial del proyecto

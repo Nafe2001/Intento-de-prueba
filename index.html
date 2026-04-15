@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore - Tienda de Videojuegos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">🎮 GameStore</div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Bienvenido a GameStore</h1>
+                <p>Los mejores videojuegos de PS3, PS4, PS5, Xbox y Xbox Series X/S</p>
+                <a href="#productos" class="btn">Ver Catálogo</a>
+            </div>
+        </section>
+
+        <section id="productos" class="productos">
+            <h2>Nuestros Productos</h2>
+            <div class="filtros">
+                <button class="filtro-btn active" data-filtro="todos">Todos</button>
+                <button class="filtro-btn" data-filtro="ps3">PS3</button>
+                <button class="filtro-btn" data-filtro="ps4">PS4</button>
+                <button class="filtro-btn" data-filtro="ps5">PS5</button>
+                <button class="filtro-btn" data-filtro="xbox">Xbox</button>
+            </div>
+            
+            <div class="grid-productos">
+                <!-- PS3 -->
+                <div class="producto" data-consola="ps3">
+                    <img src="https://via.placeholder.com/250x350?text=The+Last+of+Us" alt="The Last of Us">
+                    <h3>The Last of Us</h3>
+                    <p class="consola">PlayStation 3</p>
+                    <p class="precio">$19.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+
+                <div class="producto" data-consola="ps3">
+                    <img src="https://via.placeholder.com/250x350?text=Metal+Gear+Solid+V" alt="Metal Gear Solid V">
+                    <h3>Metal Gear Solid V</h3>
+                    <p class="consola">PlayStation 3</p>
+                    <p class="precio">$14.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+
+                <!-- PS4 -->
+                <div class="producto" data-consola="ps4">
+                    <img src="https://via.placeholder.com/250x350?text=God+of+War" alt="God of War">
+                    <h3>God of War</h3>
+                    <p class="consola">PlayStation 4</p>
+                    <p class="precio">$29.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+
+                <div class="producto" data-consola="ps4">
+                    <img src="https://via.placeholder.com/250x350?text=Elden+Ring" alt="Elden Ring">
+                    <h3>Elden Ring</h3>
+                    <p class="consola">PlayStation 4</p>
+                    <p class="precio">$39.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+
+                <!-- PS5 -->
+                <div class="producto" data-consola="ps5">
+                    <img src="https://via.placeholder.com/250x350?text=Final+Fantasy+XVI" alt="Final Fantasy XVI">
+                    <h3>Final Fantasy XVI</h3>
+                    <p class="consola">PlayStation 5</p>
+                    <p class="precio">$59.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+
+                <div class="producto" data-consola="ps5">
+                    <img src="https://via.placeholder.com/250x350?text=Spider-Man+2" alt="Spider-Man 2">
+                    <h3>Marvel's Spider-Man 2</h3>
+                    <p class="consola">PlayStation 5</p>
+                    <p class="precio">$59.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+
+                <!-- Xbox -->
+                <div class="producto" data-consola="xbox">
+                    <img src="https://via.placeholder.com/250x350?text=Halo+Infinite" alt="Halo Infinite">
+                    <h3>Halo Infinite</h3>
+                    <p class="consola">Xbox Series X/S</p>
+                    <p class="precio">$59.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+
+                <div class="producto" data-consola="xbox">
+                    <img src="https://via.placeholder.com/250x350?text=Starfield" alt="Starfield">
+                    <h3>Starfield</h3>
+                    <p class="consola">Xbox Series X/S</p>
+                    <p class="precio">$69.99</p>
+                    <button class="btn-comprar">Agregar al Carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Contáctanos</h2>
+            <form class="formulario">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-grupo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GameStore. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
